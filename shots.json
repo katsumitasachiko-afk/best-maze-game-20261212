@@ -1,0 +1,10 @@
+{
+  "viewport": { "width": 1280, "height": 720 },
+  "format": "jpeg",
+  "screenshots": [
+    { "file": "screenshots/1-cover.jpg", "query": "?shot=cover&seed=27183", "description": "A cartographer midway through the Verdigris Vault, with an incomplete living chart and the coral exit in view." },
+    { "file": "screenshots/2-deep.jpg", "query": "?shot=deep&seed=27183", "description": "The larger Heart of the Tide with three keepers, seven memory pearls and a different architectural palette." },
+    { "file": "screenshots/3-tool.jpg", "query": "?shot=tool&seed=27183", "description": "The Violet Observatory with an opened sluice and an active compass thread to the key." },
+    { "file": "screenshots/4-finish.jpg", "query": "?shot=finish&seed=27183", "description": "A real solved route, recovered memories and the scored finish panel inviting the next expedition." }
+  ]
+}

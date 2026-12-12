@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081e27">
+  <meta name="description" content="Chart six drowned vaults. Change the waterways. Carry your light home.">
+  <title>TIDEGLASS — The Drowned Archive</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="play-area" aria-label="Tideglass maze game">
+    <canvas id="maze" width="1280" height="720" tabindex="0" aria-label="Maze. Move with WASD or arrows, or click a corridor. Space reveals a route; E opens a nearby sluice; H explains the game."></canvas>
+    <p id="accessible-status" class="screen-reader" aria-live="polite"></p>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
